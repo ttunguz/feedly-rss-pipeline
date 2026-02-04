@@ -90,11 +90,19 @@ begin
 
     logger.info("News digest saved to #{report_path}")
 
-    # Export manual review queue
+    # Export manual review queue & create Asana task
     pending_count = review_queue.pending.size
     if pending_count > 0
       review_report = review_queue.export_markdown("reports/#{date}-manual-review-queue.md")
       logger.info("Manual review queue exported: #{review_report} (#{pending_count} companies)")
+
+      # Create Asana task
+      task_result = review_queue.create_asana_task
+      if task_result && task_result['success']
+        logger.info("Created Asana task: #{task_result['task_id']}")
+      else
+        logger.error("Failed to create Asana task: #{task_result['error']}")
+      end
     end
 
     puts "\n" + "="*80

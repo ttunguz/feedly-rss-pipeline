@@ -88,6 +88,67 @@ These may be:
     output_path
   end
 
+  # Create Asana task with manual review queue
+  def create_asana_task
+    return nil if pending.empty?
+
+    # Create a summary (Asana has 65KB limit on notes)
+    # Group domains to show unique companies only
+    unique_domains = pending.map { |e| e['domain'] }.uniq
+
+    task_notes = <<~NOTES
+# Manual Review Queue - #{Time.now.strftime('%Y-%m-%d')}
+
+**Total Companies:** #{unique_domains.size}
+
+Companies mentioned in RSS feeds that were not found in Harmonic's database. These may be:
+- Very early-stage startups (pre-funding)
+- Stealth companies
+- Non-tech companies or media sites
+- Personal projects/blogs
+
+## Companies to Review
+
+#{unique_domains.sort.map { |d| "- #{d}" }.join("\n")}
+
+## Action Required
+
+For each domain above :
+1. Visit website (https://domain.com)
+2. Check LinkedIn for founders
+3. Search for funding news
+4. If relevant startup, add to Attio
+5. If not relevant, mark as reviewed
+
+## Full Report
+
+See detailed report with source articles :
+`~/Documents/coding/feedly/reports/#{Time.now.strftime('%Y-%m-%d')}-qualifying-startups.md`
+
+    NOTES
+
+    # Create task via TaskAPI
+    title = "[Feedly] Review #{unique_domains.size} Companies Not in Harmonic"
+    due_date = Time.now.strftime('%Y-%m-%d')
+
+    # Use Open3.capture2 for better control
+    require 'open3'
+
+    # Build the code parameter
+    code_param = "TaskAPI.create(title: #{title.inspect}, assignee: 'tom', due_date: #{due_date.inspect}, notes: #{task_notes.inspect})"
+
+    stdout, status = Open3.capture2(
+      '/Users/tomasztunguz/Documents/coding/code-mode/rust/target/release/execute',
+      '--code', code_param
+    )
+
+    return { success: false, error: "Command failed with status #{status.exitstatus}" } unless status.success?
+
+    JSON.parse(stdout)
+  rescue StandardError => e
+    { success: false, error: e.message }
+  end
+
   private
 
   def load_queue

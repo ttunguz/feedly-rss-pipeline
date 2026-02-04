@@ -59,6 +59,12 @@ class FeedlyClient
     http.use_ssl = true
     http.read_timeout = 30
 
+    # Configure SSL certificates for launchd environment
+    if ENV['SSL_CERT_FILE'] && File.exist?(ENV['SSL_CERT_FILE'])
+      http.ca_file = ENV['SSL_CERT_FILE']
+    end
+    http.verify_mode = OpenSSL::SSL::VERIFY_PEER
+
     request = Net::HTTP::Get.new(uri)
     request['Authorization'] = "Bearer #{@access_token}"
     request['Content-Type'] = 'application/json'
