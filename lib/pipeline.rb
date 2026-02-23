@@ -100,32 +100,28 @@ class FeedlyPipeline
     today = Time.now.strftime('%Y-%m-%d')
     task_title = "[Feedly] Review #{domains.size} Companies Not in Harmonic"
 
-    # Build task notes with domain list & escape special characters
-    notes = "Companies found in Feedly articles that need manual review (not found in Harmonic):\\n\\n"
+    # Build task notes
+    notes_lines = ["Companies found in Feedly articles that need manual review (not found in Harmonic):", ""]
     domains.each do |domain|
-      notes += "• #{domain}\\n"
+      notes_lines << "• #{domain}"
     end
-    notes += "\\nAction : Research each company & decide if it should be added to Attio."
+    notes_lines << ""
+    notes_lines << "Action : Research each company & decide if it should be added to Attio."
+    notes = notes_lines.join("\n")
 
-    # Create task via TaskAPI (write notes to temp file to avoid escaping issues)
-    notes_file = "/tmp/feedly_task_notes_#{Time.now.to_i}.txt"
-    File.write(notes_file, notes.gsub("\\n", "\n"))
-
-    # Use file-based approach for notes
+    # Create task via TaskAPI (pass code via stdin to avoid shell escaping issues)
+    # Using .inspect ensures proper escaping of strings for the executor
     code = <<~RUBY
-      notes = File.read('#{notes_file}')
       TaskAPI.create(
-        title: '#{task_title.gsub("'", "\\\\'")}',
+        title: #{task_title.inspect},
         assignee: 'tt@theoryvc.com',
-        due_date: '#{today}',
-        notes: notes,
-        project: 'Agent Tasks'
+        due_date: #{today.inspect},
+        notes: #{notes.inspect},
+        project: #{ASANA_PROJECT.inspect}
       )
     RUBY
 
-    stdout, stderr, status = Open3.capture3(RUST_EXECUTOR, '--code', code)
-
-    File.delete(notes_file) if File.exist?(notes_file)
+    stdout, stderr, status = Open3.capture3(RUST_EXECUTOR, stdin_data: code)
 
     if status.success?
       result = JSON.parse(stdout)

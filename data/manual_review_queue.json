@@ -3982,5 +3982,565 @@
     "reason": "Test reason",
     "added_at": "2026-02-02T16:38:17-08:00",
     "reviewed": false
+  },
+  {
+    "domain": "loonlang.com",
+    "article_title": "Loon: A functional lang with invisible types, safe ownership, and alg. effects",
+    "article_url": "https://loonlang.com",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:13-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "dialup95.com",
+    "article_title": "DialUp95 – A 90s inspired nostalgia hit",
+    "article_url": "https://dialup95.com/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:14-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "wiki.xxiivv.com",
+    "article_title": "Permacomputing",
+    "article_url": "https://wiki.xxiivv.com/site/permacomputing.html",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:15-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "nekonomicon.irixnet.org",
+    "article_title": "The Nekonomicon – Nekochan.net Archive, Updated",
+    "article_url": "http://nekonomicon.irixnet.org/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:20-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "girl.surgery",
+    "article_title": "I wrote about a bad paper",
+    "article_url": "https://girl.surgery/bad_paper",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:21-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "deadlanguagesociety.com",
+    "article_title": "How far back in time can you understand English?",
+    "article_url": "https://www.deadlanguagesociety.com/p/how-far-back-in-time-understand-english",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:23-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "cryptography.watch",
+    "article_title": "DJB's Cryptographic Odyssey: From Code Hero to Standards Gadfly",
+    "article_url": "https://cryptography.watch/articles/djb-cryptographic-odyssey/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:24-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "loonlang.com",
+    "article_title": "Loon: A functional lang with invisible types, safe ownership, and alg. effects",
+    "article_url": "https://loonlang.com",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:25-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "dialup95.com",
+    "article_title": "DialUp95 – A 90s inspired nostalgia hit",
+    "article_url": "https://dialup95.com/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:25-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "wiki.xxiivv.com",
+    "article_title": "Permacomputing",
+    "article_url": "https://wiki.xxiivv.com/site/permacomputing.html",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:27-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "nekonomicon.irixnet.org",
+    "article_title": "The Nekonomicon – Nekochan.net Archive, Updated",
+    "article_url": "http://nekonomicon.irixnet.org/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:32-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "girl.surgery",
+    "article_title": "I wrote about a bad paper",
+    "article_url": "https://girl.surgery/bad_paper",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:33-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "deadlanguagesociety.com",
+    "article_title": "How far back in time can you understand English?",
+    "article_url": "https://www.deadlanguagesociety.com/p/how-far-back-in-time-understand-english",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:34-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "cryptography.watch",
+    "article_title": "DJB's Cryptographic Odyssey: From Code Hero to Standards Gadfly",
+    "article_url": "https://cryptography.watch/articles/djb-cryptographic-odyssey/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:35-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "loonlang.com",
+    "article_title": "Loon: A functional lang with invisible types, safe ownership, and alg. effects",
+    "article_url": "https://loonlang.com",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:36-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "dialup95.com",
+    "article_title": "DialUp95 – A 90s inspired nostalgia hit",
+    "article_url": "https://dialup95.com/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:37-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "wiki.xxiivv.com",
+    "article_title": "Permacomputing",
+    "article_url": "https://wiki.xxiivv.com/site/permacomputing.html",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:38-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "nekonomicon.irixnet.org",
+    "article_title": "The Nekonomicon – Nekochan.net Archive, Updated",
+    "article_url": "http://nekonomicon.irixnet.org/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:43-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "girl.surgery",
+    "article_title": "I wrote about a bad paper",
+    "article_url": "https://girl.surgery/bad_paper",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:44-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "deadlanguagesociety.com",
+    "article_title": "How far back in time can you understand English?",
+    "article_url": "https://www.deadlanguagesociety.com/p/how-far-back-in-time-understand-english",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:46-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "cryptography.watch",
+    "article_title": "DJB's Cryptographic Odyssey: From Code Hero to Standards Gadfly",
+    "article_url": "https://cryptography.watch/articles/djb-cryptographic-odyssey/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:47-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "loonlang.com",
+    "article_title": "Loon: A functional lang with invisible types, safe ownership, and alg. effects",
+    "article_url": "https://loonlang.com",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:47-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "dialup95.com",
+    "article_title": "DialUp95 – A 90s inspired nostalgia hit",
+    "article_url": "https://dialup95.com/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:48-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "wiki.xxiivv.com",
+    "article_title": "Permacomputing",
+    "article_url": "https://wiki.xxiivv.com/site/permacomputing.html",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:49-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "nekonomicon.irixnet.org",
+    "article_title": "The Nekonomicon – Nekochan.net Archive, Updated",
+    "article_url": "http://nekonomicon.irixnet.org/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:56-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "girl.surgery",
+    "article_title": "I wrote about a bad paper",
+    "article_url": "https://girl.surgery/bad_paper",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:57-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "deadlanguagesociety.com",
+    "article_title": "How far back in time can you understand English?",
+    "article_url": "https://www.deadlanguagesociety.com/p/how-far-back-in-time-understand-english",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:16:59-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "cryptography.watch",
+    "article_title": "DJB's Cryptographic Odyssey: From Code Hero to Standards Gadfly",
+    "article_url": "https://cryptography.watch/articles/djb-cryptographic-odyssey/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:00-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "loonlang.com",
+    "article_title": "Loon: A functional lang with invisible types, safe ownership, and alg. effects",
+    "article_url": "https://loonlang.com",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:00-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "dialup95.com",
+    "article_title": "DialUp95 – A 90s inspired nostalgia hit",
+    "article_url": "https://dialup95.com/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:01-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "wiki.xxiivv.com",
+    "article_title": "Permacomputing",
+    "article_url": "https://wiki.xxiivv.com/site/permacomputing.html",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:02-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "nekonomicon.irixnet.org",
+    "article_title": "The Nekonomicon – Nekochan.net Archive, Updated",
+    "article_url": "http://nekonomicon.irixnet.org/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:11-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "girl.surgery",
+    "article_title": "I wrote about a bad paper",
+    "article_url": "https://girl.surgery/bad_paper",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:12-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "deadlanguagesociety.com",
+    "article_title": "How far back in time can you understand English?",
+    "article_url": "https://www.deadlanguagesociety.com/p/how-far-back-in-time-understand-english",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:14-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "cryptography.watch",
+    "article_title": "DJB's Cryptographic Odyssey: From Code Hero to Standards Gadfly",
+    "article_url": "https://cryptography.watch/articles/djb-cryptographic-odyssey/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:15-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "loonlang.com",
+    "article_title": "Loon: A functional lang with invisible types, safe ownership, and alg. effects",
+    "article_url": "https://loonlang.com",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:16-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "dialup95.com",
+    "article_title": "DialUp95 – A 90s inspired nostalgia hit",
+    "article_url": "https://dialup95.com/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:16-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "wiki.xxiivv.com",
+    "article_title": "Permacomputing",
+    "article_url": "https://wiki.xxiivv.com/site/permacomputing.html",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:18-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "nekonomicon.irixnet.org",
+    "article_title": "The Nekonomicon – Nekochan.net Archive, Updated",
+    "article_url": "http://nekonomicon.irixnet.org/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:23-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "girl.surgery",
+    "article_title": "I wrote about a bad paper",
+    "article_url": "https://girl.surgery/bad_paper",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:25-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "deadlanguagesociety.com",
+    "article_title": "How far back in time can you understand English?",
+    "article_url": "https://www.deadlanguagesociety.com/p/how-far-back-in-time-understand-english",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:27-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "cryptography.watch",
+    "article_title": "DJB's Cryptographic Odyssey: From Code Hero to Standards Gadfly",
+    "article_url": "https://cryptography.watch/articles/djb-cryptographic-odyssey/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:28-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "loonlang.com",
+    "article_title": "Loon: A functional lang with invisible types, safe ownership, and alg. effects",
+    "article_url": "https://loonlang.com",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:28-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "dialup95.com",
+    "article_title": "DialUp95 – A 90s inspired nostalgia hit",
+    "article_url": "https://dialup95.com/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:29-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "wiki.xxiivv.com",
+    "article_title": "Permacomputing",
+    "article_url": "https://wiki.xxiivv.com/site/permacomputing.html",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:31-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "nekonomicon.irixnet.org",
+    "article_title": "The Nekonomicon – Nekochan.net Archive, Updated",
+    "article_url": "http://nekonomicon.irixnet.org/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:36-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "girl.surgery",
+    "article_title": "I wrote about a bad paper",
+    "article_url": "https://girl.surgery/bad_paper",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:37-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "deadlanguagesociety.com",
+    "article_title": "How far back in time can you understand English?",
+    "article_url": "https://www.deadlanguagesociety.com/p/how-far-back-in-time-understand-english",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:39-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "cryptography.watch",
+    "article_title": "DJB's Cryptographic Odyssey: From Code Hero to Standards Gadfly",
+    "article_url": "https://cryptography.watch/articles/djb-cryptographic-odyssey/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:39-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "loonlang.com",
+    "article_title": "Loon: A functional lang with invisible types, safe ownership, and alg. effects",
+    "article_url": "https://loonlang.com",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:40-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "dialup95.com",
+    "article_title": "DialUp95 – A 90s inspired nostalgia hit",
+    "article_url": "https://dialup95.com/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:41-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "wiki.xxiivv.com",
+    "article_title": "Permacomputing",
+    "article_url": "https://wiki.xxiivv.com/site/permacomputing.html",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:42-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "nekonomicon.irixnet.org",
+    "article_title": "The Nekonomicon – Nekochan.net Archive, Updated",
+    "article_url": "http://nekonomicon.irixnet.org/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:47-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "girl.surgery",
+    "article_title": "I wrote about a bad paper",
+    "article_url": "https://girl.surgery/bad_paper",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:48-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "deadlanguagesociety.com",
+    "article_title": "How far back in time can you understand English?",
+    "article_url": "https://www.deadlanguagesociety.com/p/how-far-back-in-time-understand-english",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:50-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "cryptography.watch",
+    "article_title": "DJB's Cryptographic Odyssey: From Code Hero to Standards Gadfly",
+    "article_url": "https://cryptography.watch/articles/djb-cryptographic-odyssey/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:51-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "loonlang.com",
+    "article_title": "Loon: A functional lang with invisible types, safe ownership, and alg. effects",
+    "article_url": "https://loonlang.com",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:52-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "dialup95.com",
+    "article_title": "DialUp95 – A 90s inspired nostalgia hit",
+    "article_url": "https://dialup95.com/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:52-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "wiki.xxiivv.com",
+    "article_title": "Permacomputing",
+    "article_url": "https://wiki.xxiivv.com/site/permacomputing.html",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:53-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "nekonomicon.irixnet.org",
+    "article_title": "The Nekonomicon – Nekochan.net Archive, Updated",
+    "article_url": "http://nekonomicon.irixnet.org/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:17:59-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "girl.surgery",
+    "article_title": "I wrote about a bad paper",
+    "article_url": "https://girl.surgery/bad_paper",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:18:00-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "deadlanguagesociety.com",
+    "article_title": "How far back in time can you understand English?",
+    "article_url": "https://www.deadlanguagesociety.com/p/how-far-back-in-time-understand-english",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:18:01-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "cryptography.watch",
+    "article_title": "DJB's Cryptographic Odyssey: From Code Hero to Standards Gadfly",
+    "article_url": "https://cryptography.watch/articles/djb-cryptographic-odyssey/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:18:02-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "loonlang.com",
+    "article_title": "Loon: A functional lang with invisible types, safe ownership, and alg. effects",
+    "article_url": "https://loonlang.com",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:18:03-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "dialup95.com",
+    "article_title": "DialUp95 – A 90s inspired nostalgia hit",
+    "article_url": "https://dialup95.com/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:18:04-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "wiki.xxiivv.com",
+    "article_title": "Permacomputing",
+    "article_url": "https://wiki.xxiivv.com/site/permacomputing.html",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:18:05-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "nekonomicon.irixnet.org",
+    "article_title": "The Nekonomicon – Nekochan.net Archive, Updated",
+    "article_url": "http://nekonomicon.irixnet.org/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:18:10-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "girl.surgery",
+    "article_title": "I wrote about a bad paper",
+    "article_url": "https://girl.surgery/bad_paper",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:18:11-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "deadlanguagesociety.com",
+    "article_title": "How far back in time can you understand English?",
+    "article_url": "https://www.deadlanguagesociety.com/p/how-far-back-in-time-understand-english",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:18:13-08:00",
+    "reviewed": false
+  },
+  {
+    "domain": "cryptography.watch",
+    "article_title": "DJB's Cryptographic Odyssey: From Code Hero to Standards Gadfly",
+    "article_url": "https://cryptography.watch/articles/djb-cryptographic-odyssey/",
+    "reason": "Company not found in Harmonic",
+    "added_at": "2026-02-21T11:18:13-08:00",
+    "reviewed": false
   }
 ]
